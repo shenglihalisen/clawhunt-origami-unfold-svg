@@ -1,0 +1,47 @@
+:root {
+  --bg-0: #101a2b;
+  --bg-1: #1b2b45;
+  --ink: #eef3f8;
+  --ink-2: #9db0c4;
+  --accent: #e7a45c;
+  --hud: rgba(9, 24, 42, .88);
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--bg-0); }
+body { font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+  color: var(--ink); min-width: 0; }
+
+/* ---------- stage (960 x 540 logical SVG canvas, scaled by motion.js) ---------- */
+.stage-wrap { margin: 0 auto; width: min(100vw, 960px); overflow: hidden; }
+.scene { display: block; width: 960px; height: 540px; transform-origin: top left; }
+.kicker { font: 600 13px "Segoe UI", system-ui, sans-serif; letter-spacing: 4px; fill: #9db0c4; }
+.subtitle { font: 700 22px "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #eef3f8; }
+.caption { font: 500 13px "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #7f95ad; letter-spacing: 1px; }
+
+/* ---------- HUD (hidden in ?clean=1 frames) ---------- */
+.hud { position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%); z-index: 30;
+  display: flex; align-items: center; gap: 8px; padding: 8px 12px; border-radius: 14px;
+  background: var(--hud); box-shadow: 0 10px 26px rgba(0, 0, 0, .35); color: #fff;
+  max-width: calc(100vw - 16px); flex-wrap: wrap; justify-content: center; }
+.hbtn { font-family: inherit; font-size: 12.5px; font-weight: 700; color: #fff; background: rgba(255, 255, 255, .1);
+  border: 1px solid rgba(255, 255, 255, .18); border-radius: 9px; padding: 6px 10px; cursor: pointer; white-space: nowrap; }
+.hbtn:hover { background: rgba(255, 255, 255, .18); }
+.hbtn.ghost { background: transparent; }
+.hbtn[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #1b2b45; }
+.hbtn:focus-visible, #scrub:focus-visible { outline: 2px solid #ffd27a; outline-offset: 2px; }
+.speeds { display: inline-flex; gap: 4px; }
+.speeds .hbtn { padding: 6px 7px; font-size: 12px; }
+#scrub { width: 200px; accent-color: var(--accent); cursor: pointer; }
+.timecode { font-family: ui-monospace, Consolas, monospace; font-size: 12.5px; min-width: 58px; text-align: right; }
+.stage-label, .hash { font-size: 12px; color: #c4d2e0; white-space: nowrap; }
+.hash { font-family: ui-monospace, Consolas, monospace; color: #91a7bd; }
+
+body.clean .hud { display: none; }
+
+@media (max-width: 720px) {
+  .hud { gap: 6px; padding: 7px 8px; }
+  #scrub { width: 110px; }
+  .timecode { min-width: 48px; }
+  .stage-label { display: none; }
+}

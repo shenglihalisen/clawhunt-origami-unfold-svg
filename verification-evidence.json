@@ -1,0 +1,2046 @@
+{
+ "math": {
+  "0": {
+   "t": 0.0,
+   "stage": "阶段 1 · 左上折页展开",
+   "flaps": {
+    "tl": {
+     "p": 0.0,
+     "theta": 3.142,
+     "cos": -1.0,
+     "shade": 1.0,
+     "corner": [
+      480.0,
+      270.0
+     ],
+     "points": "480.00,270.00 480.00,110.00 320.00,270.00",
+     "color": "rgb(246,239,226)",
+     "creaseOpacity": 0.15
+    },
+    "tr": {
+     "p": 0.0,
+     "theta": 3.142,
+     "cos": -1.0,
+     "shade": 1.0,
+     "corner": [
+      480.0,
+      270.0
+     ],
+     "points": "480.00,270.00 480.00,110.00 640.00,270.00",
+     "color": "rgb(246,239,226)",
+     "creaseOpacity": 0.15
+    },
+    "br": {
+     "p": 0.0,
+     "theta": 3.142,
+     "cos": -1.0,
+     "shade": 1.0,
+     "corner": [
+      480.0,
+      270.0
+     ],
+     "points": "480.00,270.00 640.00,270.00 480.00,430.00",
+     "color": "rgb(246,239,226)",
+     "creaseOpacity": 0.15
+    },
+    "bl": {
+     "p": 0.0,
+     "theta": 3.142,
+     "cos": -1.0,
+     "shade": 1.0,
+     "corner": [
+      480.0,
+      270.0
+     ],
+     "points": "480.00,270.00 320.00,270.00 480.00,430.00",
+     "color": "rgb(246,239,226)",
+     "creaseOpacity": 0.15
+    }
+   }
+  },
+  "650": {
+   "t": 650.0,
+   "stage": "阶段 1 · 左上折页展开",
+   "flaps": {
+    "tl": {
+     "p": 0.5,
+     "theta": 1.571,
+     "cos": 0.0,
+     "shade": 0.68,
+     "corner": [
+      400.0,
+      190.0
+     ],
+     "points": "400.00,190.00 480.00,110.00 320.00,270.00",
+     "color": "rgb(167,163,154)",
+     "creaseOpacity": 0.525
+    },
+    "tr": {
+     "p": 0.0,
+     "theta": 3.142,
+     "cos": -1.0,
+     "shade": 1.0,
+     "corner": [
+      480.0,
+      270.0
+     ],
+     "points": "480.00,270.00 480.00,110.00 640.00,270.00",
+     "color": "rgb(246,239,226)",
+     "creaseOpacity": 0.15
+    },
+    "br": {
+     "p": 0.0,
+     "theta": 3.142,
+     "cos": -1.0,
+     "shade": 1.0,
+     "corner": [
+      480.0,
+      270.0
+     ],
+     "points": "480.00,270.00 640.00,270.00 480.00,430.00",
+     "color": "rgb(246,239,226)",
+     "creaseOpacity": 0.15
+    },
+    "bl": {
+     "p": 0.0,
+     "theta": 3.142,
+     "cos": -1.0,
+     "shade": 1.0,
+     "corner": [
+      480.0,
+      270.0
+     ],
+     "points": "480.00,270.00 320.00,270.00 480.00,430.00",
+     "color": "rgb(246,239,226)",
+     "creaseOpacity": 0.15
+    }
+   }
+  },
+  "1300": {
+   "t": 1300.0,
+   "stage": "阶段 2 · 右上折页展开",
+   "flaps": {
+    "tl": {
+     "p": 1.0,
+     "theta": 0.0,
+     "cos": 1.0,
+     "shade": 1.0,
+     "corner": [
+      320.0,
+      110.0
+     ],
+     "points": "320.00,110.00 480.00,110.00 320.00,270.00",
+     "color": "rgb(246,239,226)",
+     "creaseOpacity": 0.9
+    },
+    "tr": {
+     "p": 0.117,
+     "theta": 2.776,
+     "cos": -0.934,
+     "shade": 0.979,
+     "corner": [
+      485.3,
+      264.7
+     ],
+     "points": "485.30,264.70 480.00,110.00 640.00,270.00",
+     "color": "rgb(241,234,221)",
+     "creaseOpacity": 0.237
+    },
+    "br": {
+     "p": 0.0,
+     "theta": 3.142,
+     "cos": -1.0,
+     "shade": 1.0,
+     "corner": [
+      480.0,
+      270.0
+     ],
+     "points": "480.00,270.00 640.00,270.00 480.00,430.00",
+     "color": "rgb(246,239,226)",
+     "creaseOpacity": 0.15
+    },
+    "bl": {
+     "p": 0.0,
+     "theta": 3.142,
+     "cos": -1.0,
+     "shade": 1.0,
+     "corner": [
+      480.0,
+      270.0
+     ],
+     "points": "480.00,270.00 320.00,270.00 480.00,430.00",
+     "color": "rgb(246,239,226)",
+     "creaseOpacity": 0.15
+    }
+   }
+  },
+  "1950": {
+   "t": 1950.0,
+   "stage": "阶段 3 · 右下折页展开",
+   "flaps": {
+    "tl": {
+     "p": 1.0,
+     "theta": 0.0,
+     "cos": 1.0,
+     "shade": 1.0,
+     "corner": [
+      320.0,
+      110.0
+     ],
+     "points": "320.00,110.00 480.00,110.00 320.00,270.00",
+     "color": "rgb(246,239,226)",
+     "creaseOpacity": 0.9
+    },
+    "tr": {
+     "p": 0.972,
+     "theta": 0.089,
+     "cos": 0.996,
+     "shade": 0.999,
+     "corner": [
+      639.68,
+      110.32
+     ],
+     "points": "639.68,110.32 480.00,110.00 640.00,270.00",
+     "color": "rgb(246,239,226)",
+     "creaseOpacity": 0.879
+    },
+    "br": {
+     "p": 0.006,
+     "theta": 3.122,
+     "cos": -1.0,
+     "shade": 1.0,
+     "corner": [
+      480.01,
+      270.01
+     ],
+     "points": "480.01,270.01 640.00,270.00 480.00,430.00",
+     "color": "rgb(246,239,226)",
+     "creaseOpacity": 0.155
+    },
+    "bl": {
+     "p": 0.0,
+     "theta": 3.142,
+     "cos": -1.0,
+     "shade": 1.0,
+     "corner": [
+      480.0,
+      270.0
+     ],
+     "points": "480.00,270.00 320.00,270.00 480.00,430.00",
+     "color": "rgb(246,239,226)",
+     "creaseOpacity": 0.15
+    }
+   }
+  },
+  "2600": {
+   "t": 2600.0,
+   "stage": "阶段 3 · 右下折页展开",
+   "flaps": {
+    "tl": {
+     "p": 1.0,
+     "theta": 0.0,
+     "cos": 1.0,
+     "shade": 1.0,
+     "corner": [
+      320.0,
+      110.0
+     ],
+     "points": "320.00,110.00 480.00,110.00 320.00,270.00",
+     "color": "rgb(246,239,226)",
+     "creaseOpacity": 0.9
+    },
+    "tr": {
+     "p": 1.0,
+     "theta": 0.0,
+     "cos": 1.0,
+     "shade": 1.0,
+     "corner": [
+      640.0,
+      110.0
+     ],
+     "points": "640.00,110.00 480.00,110.00 640.00,270.00",
+     "color": "rgb(246,239,226)",
+     "creaseOpacity": 0.9
+    },
+    "br": {
+     "p": 0.772,
+     "theta": 0.715,
+     "cos": 0.755,
+     "shade": 0.922,
+     "corner": [
+      620.41,
+      410.41
+     ],
+     "points": "620.41,410.41 640.00,270.00 480.00,430.00",
+     "color": "rgb(227,220,208)",
+     "creaseOpacity": 0.729
+    },
+    "bl": {
+     "p": 0.0,
+     "theta": 3.142,
+     "cos": -1.0,
+     "shade": 1.0,
+     "corner": [
+      480.0,
+      270.0
+     ],
+     "points": "480.00,270.00 320.00,270.00 480.00,430.00",
+     "color": "rgb(246,239,226)",
+     "creaseOpacity": 0.15
+    }
+   }
+  },
+  "3250": {
+   "t": 3250.0,
+   "stage": "阶段 4 · 左下折页展开 / 完成",
+   "flaps": {
+    "tl": {
+     "p": 1.0,
+     "theta": 0.0,
+     "cos": 1.0,
+     "shade": 1.0,
+     "corner": [
+      320.0,
+      110.0
+     ],
+     "points": "320.00,110.00 480.00,110.00 320.00,270.00",
+     "color": "rgb(246,239,226)",
+     "creaseOpacity": 0.9
+    },
+    "tr": {
+     "p": 1.0,
+     "theta": 0.0,
+     "cos": 1.0,
+     "shade": 1.0,
+     "corner": [
+      640.0,
+      110.0
+     ],
+     "points": "640.00,110.00 480.00,110.00 640.00,270.00",
+     "color": "rgb(246,239,226)",
+     "creaseOpacity": 0.9
+    },
+    "br": {
+     "p": 1.0,
+     "theta": 0.0,
+     "cos": 1.0,
+     "shade": 1.0,
+     "corner": [
+      640.0,
+      430.0
+     ],
+     "points": "640.00,430.00 640.00,270.00 480.00,430.00",
+     "color": "rgb(246,239,226)",
+     "creaseOpacity": 0.9
+    },
+    "bl": {
+     "p": 0.303,
+     "theta": 2.19,
+     "cos": -0.58,
+     "shade": 0.866,
+     "corner": [
+      446.43,
+      303.57
+     ],
+     "points": "446.43,303.57 320.00,270.00 480.00,430.00",
+     "color": "rgb(213,207,196)",
+     "creaseOpacity": 0.377
+    }
+   }
+  },
+  "4000": {
+   "t": 4000.0,
+   "stage": "阶段 4 · 左下折页展开 / 完成",
+   "flaps": {
+    "tl": {
+     "p": 1.0,
+     "theta": 0.0,
+     "cos": 1.0,
+     "shade": 1.0,
+     "corner": [
+      320.0,
+      110.0
+     ],
+     "points": "320.00,110.00 480.00,110.00 320.00,270.00",
+     "color": "rgb(246,239,226)",
+     "creaseOpacity": 0.9
+    },
+    "tr": {
+     "p": 1.0,
+     "theta": 0.0,
+     "cos": 1.0,
+     "shade": 1.0,
+     "corner": [
+      640.0,
+      110.0
+     ],
+     "points": "640.00,110.00 480.00,110.00 640.00,270.00",
+     "color": "rgb(246,239,226)",
+     "creaseOpacity": 0.9
+    },
+    "br": {
+     "p": 1.0,
+     "theta": 0.0,
+     "cos": 1.0,
+     "shade": 1.0,
+     "corner": [
+      640.0,
+      430.0
+     ],
+     "points": "640.00,430.00 640.00,270.00 480.00,430.00",
+     "color": "rgb(246,239,226)",
+     "creaseOpacity": 0.9
+    },
+    "bl": {
+     "p": 1.0,
+     "theta": 0.0,
+     "cos": 1.0,
+     "shade": 1.0,
+     "corner": [
+      320.0,
+      430.0
+     ],
+     "points": "320.00,430.00 320.00,270.00 480.00,430.00",
+     "color": "rgb(246,239,226)",
+     "creaseOpacity": 0.9
+    }
+   }
+  }
+ },
+ "frames": {
+  "t0000": {
+   "similarity": 1.0,
+   "mismatch_pixels": 0,
+   "same_size": true
+  },
+  "t0650": {
+   "similarity": 1.0,
+   "mismatch_pixels": 0,
+   "same_size": true
+  },
+  "t1300": {
+   "similarity": 1.0,
+   "mismatch_pixels": 0,
+   "same_size": true
+  },
+  "t1950": {
+   "similarity": 1.0,
+   "mismatch_pixels": 0,
+   "same_size": true
+  },
+  "t2600": {
+   "similarity": 1.0,
+   "mismatch_pixels": 0,
+   "same_size": true
+  },
+  "t3250": {
+   "similarity": 1.0,
+   "mismatch_pixels": 0,
+   "same_size": true
+  },
+  "t4000": {
+   "similarity": 1.0,
+   "mismatch_pixels": 0,
+   "same_size": true
+  }
+ },
+ "interactions": {
+  "play_pause": {
+   "t_after_0.7s_play": 700,
+   "t_pause1": 700,
+   "t_pause2": 700,
+   "ok": true
+  },
+  "speed_025": {
+   "speed": 0.25,
+   "t_after_0.8s": 199.97499999999997,
+   "t_fast_ref": 700,
+   "ok": true
+  },
+  "scrub": {
+   "timecode": "1.830s",
+   "t": 1830,
+   "tl": "320,110 480,110 320,270",
+   "ok": true
+  },
+  "fps": {
+   "frames": 60,
+   "elapsed_ms": 1019.3,
+   "fps": 58.9
+  }
+ },
+ "screenshots": {
+  "shot_390.png": {
+   "width": 390,
+   "height": 844,
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "gray_stddev": 49.62,
+   "rendered": true
+  },
+  "shot_768.png": {
+   "width": 768,
+   "height": 900,
+   "scrollWidth": 768,
+   "innerWidth": 768,
+   "gray_stddev": 63.29,
+   "rendered": true
+  },
+  "shot_1440.png": {
+   "width": 1440,
+   "height": 900,
+   "scrollWidth": 1440,
+   "innerWidth": 1440,
+   "gray_stddev": 58.31,
+   "rendered": true
+  }
+ },
+ "checks": [
+  {
+   "name": "layout: all 21 required paths exist",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "math: state at t=0 within bounds",
+   "ok": true,
+   "detail": "{'t': 0.0, 'stage': '阶段 1 · 左上折页展开', 'flaps': {'tl': {'p': 0.0, 'theta': 3.142, 'cos': -1.0, 'shade': 1.0, 'corner': [480.0, 270.0], 'points': '480.00,270.00 480.00,110.00 320.00,270.00', 'color': 'rgb(246,239,226)', 'creaseOpacity': 0.15}, 'tr': {'p': 0.0, 'theta': 3.142, 'cos': -1.0, 'shade': 1.0, 'corner': [480.0, 270.0], 'points': '480.00,270.00 480.00,110.00 640.00,270.00', 'color': 'rgb(246,"
+  },
+  {
+   "name": "math: state at t=650 within bounds",
+   "ok": true,
+   "detail": "{'t': 650.0, 'stage': '阶段 1 · 左上折页展开', 'flaps': {'tl': {'p': 0.5, 'theta': 1.571, 'cos': 0.0, 'shade': 0.68, 'corner': [400.0, 190.0], 'points': '400.00,190.00 480.00,110.00 320.00,270.00', 'color': 'rgb(167,163,154)', 'creaseOpacity': 0.525}, 'tr': {'p': 0.0, 'theta': 3.142, 'cos': -1.0, 'shade': 1.0, 'corner': [480.0, 270.0], 'points': '480.00,270.00 480.00,110.00 640.00,270.00', 'color': 'rgb(2"
+  },
+  {
+   "name": "math: state at t=1300 within bounds",
+   "ok": true,
+   "detail": "{'t': 1300.0, 'stage': '阶段 2 · 右上折页展开', 'flaps': {'tl': {'p': 1.0, 'theta': 0.0, 'cos': 1.0, 'shade': 1.0, 'corner': [320.0, 110.0], 'points': '320.00,110.00 480.00,110.00 320.00,270.00', 'color': 'rgb(246,239,226)', 'creaseOpacity': 0.9}, 'tr': {'p': 0.117, 'theta': 2.776, 'cos': -0.934, 'shade': 0.979, 'corner': [485.3, 264.7], 'points': '485.30,264.70 480.00,110.00 640.00,270.00', 'color': 'rgb"
+  },
+  {
+   "name": "math: state at t=1950 within bounds",
+   "ok": true,
+   "detail": "{'t': 1950.0, 'stage': '阶段 3 · 右下折页展开', 'flaps': {'tl': {'p': 1.0, 'theta': 0.0, 'cos': 1.0, 'shade': 1.0, 'corner': [320.0, 110.0], 'points': '320.00,110.00 480.00,110.00 320.00,270.00', 'color': 'rgb(246,239,226)', 'creaseOpacity': 0.9}, 'tr': {'p': 0.972, 'theta': 0.089, 'cos': 0.996, 'shade': 0.999, 'corner': [639.68, 110.32], 'points': '639.68,110.32 480.00,110.00 640.00,270.00', 'color': 'rg"
+  },
+  {
+   "name": "math: state at t=2600 within bounds",
+   "ok": true,
+   "detail": "{'t': 2600.0, 'stage': '阶段 3 · 右下折页展开', 'flaps': {'tl': {'p': 1.0, 'theta': 0.0, 'cos': 1.0, 'shade': 1.0, 'corner': [320.0, 110.0], 'points': '320.00,110.00 480.00,110.00 320.00,270.00', 'color': 'rgb(246,239,226)', 'creaseOpacity': 0.9}, 'tr': {'p': 1.0, 'theta': 0.0, 'cos': 1.0, 'shade': 1.0, 'corner': [640.0, 110.0], 'points': '640.00,110.00 480.00,110.00 640.00,270.00', 'color': 'rgb(246,239,"
+  },
+  {
+   "name": "math: state at t=3250 within bounds",
+   "ok": true,
+   "detail": "{'t': 3250.0, 'stage': '阶段 4 · 左下折页展开 / 完成', 'flaps': {'tl': {'p': 1.0, 'theta': 0.0, 'cos': 1.0, 'shade': 1.0, 'corner': [320.0, 110.0], 'points': '320.00,110.00 480.00,110.00 320.00,270.00', 'color': 'rgb(246,239,226)', 'creaseOpacity': 0.9}, 'tr': {'p': 1.0, 'theta': 0.0, 'cos': 1.0, 'shade': 1.0, 'corner': [640.0, 110.0], 'points': '640.00,110.00 480.00,110.00 640.00,270.00', 'color': 'rgb(246"
+  },
+  {
+   "name": "math: state at t=4000 within bounds",
+   "ok": true,
+   "detail": "{'t': 4000.0, 'stage': '阶段 4 · 左下折页展开 / 完成', 'flaps': {'tl': {'p': 1.0, 'theta': 0.0, 'cos': 1.0, 'shade': 1.0, 'corner': [320.0, 110.0], 'points': '320.00,110.00 480.00,110.00 320.00,270.00', 'color': 'rgb(246,239,226)', 'creaseOpacity': 0.9}, 'tr': {'p': 1.0, 'theta': 0.0, 'cos': 1.0, 'shade': 1.0, 'corner': [640.0, 110.0], 'points': '640.00,110.00 480.00,110.00 640.00,270.00', 'color': 'rgb(246"
+  },
+  {
+   "name": "math: t=0 all corners fold to center (480,270)",
+   "ok": true,
+   "detail": "{'t': 0.0, 'stage': '阶段 1 · 左上折页展开', 'flaps': {'tl': {'p': 0.0, 'theta': 3.142, 'cos': -1.0, 'shade': 1.0, 'corner': [480.0, 270.0], 'points': '480.00,270.00 480.00,110.00 320.00,270.00', 'color': 'rgb(246,239,226)', 'creaseOpacity': 0.15}, 'tr': {'p': 0.0, 'theta': 3.142, 'cos': -1.0, 'shade': 1.0, 'corner': [480.0, 270.0], 'points': '480.00,270.00 480.00,110.00 640.00,270.00', 'color': 'rgb(246,"
+  },
+  {
+   "name": "math: t=4000 all corners reach original square positions",
+   "ok": true,
+   "detail": "{'t': 4000.0, 'stage': '阶段 4 · 左下折页展开 / 完成', 'flaps': {'tl': {'p': 1.0, 'theta': 0.0, 'cos': 1.0, 'shade': 1.0, 'corner': [320.0, 110.0], 'points': '320.00,110.00 480.00,110.00 320.00,270.00', 'color': 'rgb(246,239,226)', 'creaseOpacity': 0.9}, 'tr': {'p': 1.0, 'theta': 0.0, 'cos': 1.0, 'shade': 1.0, 'corner': [640.0, 110.0], 'points': '640.00,110.00 480.00,110.00 640.00,270.00', 'color': 'rgb(246"
+  },
+  {
+   "name": "math: t=4000 shading reaches 1.0 and crease opacity 0.9",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "math: folded/flat flap areas each equal diamond area 51200",
+   "ok": true,
+   "detail": "(51200.0, 51200.0)"
+  },
+  {
+   "name": "math: base diamond + 4 flat corner triangles = full square 102400",
+   "ok": true,
+   "detail": "102400.0"
+  },
+  {
+   "name": "math: deterministic hash = 07f47827",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "static: solution has zero external http(s) references",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "t=0 no JS errors",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "t=0 no external resource hosts",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "t=0 timecode",
+   "ok": true,
+   "detail": "0.000s"
+  },
+  {
+   "name": "t=0 clean hides controls",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "t=0 JS hash matches independent Python hash",
+   "ok": true,
+   "detail": "('07f47827', '07f47827')"
+  },
+  {
+   "name": "t=0 state.tl.p",
+   "ok": true,
+   "detail": "(0, 0.0)"
+  },
+  {
+   "name": "t=0 state.tl.theta",
+   "ok": true,
+   "detail": "(3.142, 3.142)"
+  },
+  {
+   "name": "t=0 state.tl.cos",
+   "ok": true,
+   "detail": "(-1, -1.0)"
+  },
+  {
+   "name": "t=0 state.tl.shade",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=0 state.tl.corner",
+   "ok": true,
+   "detail": "([480, 270], [480.0, 270.0])"
+  },
+  {
+   "name": "t=0 DOM flap-tl.points",
+   "ok": true,
+   "detail": "('480,270 480,110 320,270', '480.00,270.00 480.00,110.00 320.00,270.00')"
+  },
+  {
+   "name": "t=0 DOM crease-tl.opacity",
+   "ok": true,
+   "detail": "('0.150', 0.15)"
+  },
+  {
+   "name": "t=0 state.tl.color",
+   "ok": true,
+   "detail": "('rgb(246,239,226)', 'rgb(246,239,226)')"
+  },
+  {
+   "name": "t=0 state.tr.p",
+   "ok": true,
+   "detail": "(0, 0.0)"
+  },
+  {
+   "name": "t=0 state.tr.theta",
+   "ok": true,
+   "detail": "(3.142, 3.142)"
+  },
+  {
+   "name": "t=0 state.tr.cos",
+   "ok": true,
+   "detail": "(-1, -1.0)"
+  },
+  {
+   "name": "t=0 state.tr.shade",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=0 state.tr.corner",
+   "ok": true,
+   "detail": "([480, 270], [480.0, 270.0])"
+  },
+  {
+   "name": "t=0 DOM flap-tr.points",
+   "ok": true,
+   "detail": "('480,270 480,110 640,270', '480.00,270.00 480.00,110.00 640.00,270.00')"
+  },
+  {
+   "name": "t=0 DOM crease-tr.opacity",
+   "ok": true,
+   "detail": "('0.150', 0.15)"
+  },
+  {
+   "name": "t=0 state.tr.color",
+   "ok": true,
+   "detail": "('rgb(246,239,226)', 'rgb(246,239,226)')"
+  },
+  {
+   "name": "t=0 state.br.p",
+   "ok": true,
+   "detail": "(0, 0.0)"
+  },
+  {
+   "name": "t=0 state.br.theta",
+   "ok": true,
+   "detail": "(3.142, 3.142)"
+  },
+  {
+   "name": "t=0 state.br.cos",
+   "ok": true,
+   "detail": "(-1, -1.0)"
+  },
+  {
+   "name": "t=0 state.br.shade",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=0 state.br.corner",
+   "ok": true,
+   "detail": "([480, 270], [480.0, 270.0])"
+  },
+  {
+   "name": "t=0 DOM flap-br.points",
+   "ok": true,
+   "detail": "('480,270 640,270 480,430', '480.00,270.00 640.00,270.00 480.00,430.00')"
+  },
+  {
+   "name": "t=0 DOM crease-br.opacity",
+   "ok": true,
+   "detail": "('0.150', 0.15)"
+  },
+  {
+   "name": "t=0 state.br.color",
+   "ok": true,
+   "detail": "('rgb(246,239,226)', 'rgb(246,239,226)')"
+  },
+  {
+   "name": "t=0 state.bl.p",
+   "ok": true,
+   "detail": "(0, 0.0)"
+  },
+  {
+   "name": "t=0 state.bl.theta",
+   "ok": true,
+   "detail": "(3.142, 3.142)"
+  },
+  {
+   "name": "t=0 state.bl.cos",
+   "ok": true,
+   "detail": "(-1, -1.0)"
+  },
+  {
+   "name": "t=0 state.bl.shade",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=0 state.bl.corner",
+   "ok": true,
+   "detail": "([480, 270], [480.0, 270.0])"
+  },
+  {
+   "name": "t=0 DOM flap-bl.points",
+   "ok": true,
+   "detail": "('480,270 320,270 480,430', '480.00,270.00 320.00,270.00 480.00,430.00')"
+  },
+  {
+   "name": "t=0 DOM crease-bl.opacity",
+   "ok": true,
+   "detail": "('0.150', 0.15)"
+  },
+  {
+   "name": "t=0 state.bl.color",
+   "ok": true,
+   "detail": "('rgb(246,239,226)', 'rgb(246,239,226)')"
+  },
+  {
+   "name": "t=0 reference frame size 960x540",
+   "ok": true,
+   "detail": "((960, 540), (960, 540))"
+  },
+  {
+   "name": "t=0 pixel similarity >= 0.985",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "t=650 no JS errors",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "t=650 no external resource hosts",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "t=650 timecode",
+   "ok": true,
+   "detail": "0.650s"
+  },
+  {
+   "name": "t=650 clean hides controls",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "t=650 JS hash matches independent Python hash",
+   "ok": true,
+   "detail": "('07f47827', '07f47827')"
+  },
+  {
+   "name": "t=650 state.tl.p",
+   "ok": true,
+   "detail": "(0.5, 0.5)"
+  },
+  {
+   "name": "t=650 state.tl.theta",
+   "ok": true,
+   "detail": "(1.571, 1.571)"
+  },
+  {
+   "name": "t=650 state.tl.cos",
+   "ok": true,
+   "detail": "(0, 0.0)"
+  },
+  {
+   "name": "t=650 state.tl.shade",
+   "ok": true,
+   "detail": "(0.68, 0.68)"
+  },
+  {
+   "name": "t=650 state.tl.corner",
+   "ok": true,
+   "detail": "([400, 190], [400.0, 190.0])"
+  },
+  {
+   "name": "t=650 DOM flap-tl.points",
+   "ok": true,
+   "detail": "('400,190 480,110 320,270', '400.00,190.00 480.00,110.00 320.00,270.00')"
+  },
+  {
+   "name": "t=650 DOM crease-tl.opacity",
+   "ok": true,
+   "detail": "('0.525', 0.525)"
+  },
+  {
+   "name": "t=650 state.tl.color",
+   "ok": true,
+   "detail": "('rgb(167,163,154)', 'rgb(167,163,154)')"
+  },
+  {
+   "name": "t=650 state.tr.p",
+   "ok": true,
+   "detail": "(0, 0.0)"
+  },
+  {
+   "name": "t=650 state.tr.theta",
+   "ok": true,
+   "detail": "(3.142, 3.142)"
+  },
+  {
+   "name": "t=650 state.tr.cos",
+   "ok": true,
+   "detail": "(-1, -1.0)"
+  },
+  {
+   "name": "t=650 state.tr.shade",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=650 state.tr.corner",
+   "ok": true,
+   "detail": "([480, 270], [480.0, 270.0])"
+  },
+  {
+   "name": "t=650 DOM flap-tr.points",
+   "ok": true,
+   "detail": "('480,270 480,110 640,270', '480.00,270.00 480.00,110.00 640.00,270.00')"
+  },
+  {
+   "name": "t=650 DOM crease-tr.opacity",
+   "ok": true,
+   "detail": "('0.150', 0.15)"
+  },
+  {
+   "name": "t=650 state.tr.color",
+   "ok": true,
+   "detail": "('rgb(246,239,226)', 'rgb(246,239,226)')"
+  },
+  {
+   "name": "t=650 state.br.p",
+   "ok": true,
+   "detail": "(0, 0.0)"
+  },
+  {
+   "name": "t=650 state.br.theta",
+   "ok": true,
+   "detail": "(3.142, 3.142)"
+  },
+  {
+   "name": "t=650 state.br.cos",
+   "ok": true,
+   "detail": "(-1, -1.0)"
+  },
+  {
+   "name": "t=650 state.br.shade",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=650 state.br.corner",
+   "ok": true,
+   "detail": "([480, 270], [480.0, 270.0])"
+  },
+  {
+   "name": "t=650 DOM flap-br.points",
+   "ok": true,
+   "detail": "('480,270 640,270 480,430', '480.00,270.00 640.00,270.00 480.00,430.00')"
+  },
+  {
+   "name": "t=650 DOM crease-br.opacity",
+   "ok": true,
+   "detail": "('0.150', 0.15)"
+  },
+  {
+   "name": "t=650 state.br.color",
+   "ok": true,
+   "detail": "('rgb(246,239,226)', 'rgb(246,239,226)')"
+  },
+  {
+   "name": "t=650 state.bl.p",
+   "ok": true,
+   "detail": "(0, 0.0)"
+  },
+  {
+   "name": "t=650 state.bl.theta",
+   "ok": true,
+   "detail": "(3.142, 3.142)"
+  },
+  {
+   "name": "t=650 state.bl.cos",
+   "ok": true,
+   "detail": "(-1, -1.0)"
+  },
+  {
+   "name": "t=650 state.bl.shade",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=650 state.bl.corner",
+   "ok": true,
+   "detail": "([480, 270], [480.0, 270.0])"
+  },
+  {
+   "name": "t=650 DOM flap-bl.points",
+   "ok": true,
+   "detail": "('480,270 320,270 480,430', '480.00,270.00 320.00,270.00 480.00,430.00')"
+  },
+  {
+   "name": "t=650 DOM crease-bl.opacity",
+   "ok": true,
+   "detail": "('0.150', 0.15)"
+  },
+  {
+   "name": "t=650 state.bl.color",
+   "ok": true,
+   "detail": "('rgb(246,239,226)', 'rgb(246,239,226)')"
+  },
+  {
+   "name": "t=650 reference frame size 960x540",
+   "ok": true,
+   "detail": "((960, 540), (960, 540))"
+  },
+  {
+   "name": "t=650 pixel similarity >= 0.985",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "t=1300 no JS errors",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "t=1300 no external resource hosts",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "t=1300 timecode",
+   "ok": true,
+   "detail": "1.300s"
+  },
+  {
+   "name": "t=1300 clean hides controls",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "t=1300 JS hash matches independent Python hash",
+   "ok": true,
+   "detail": "('07f47827', '07f47827')"
+  },
+  {
+   "name": "t=1300 state.tl.p",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=1300 state.tl.theta",
+   "ok": true,
+   "detail": "(0, 0.0)"
+  },
+  {
+   "name": "t=1300 state.tl.cos",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=1300 state.tl.shade",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=1300 state.tl.corner",
+   "ok": true,
+   "detail": "([320, 110], [320.0, 110.0])"
+  },
+  {
+   "name": "t=1300 DOM flap-tl.points",
+   "ok": true,
+   "detail": "('320,110 480,110 320,270', '320.00,110.00 480.00,110.00 320.00,270.00')"
+  },
+  {
+   "name": "t=1300 DOM crease-tl.opacity",
+   "ok": true,
+   "detail": "('0.900', 0.9)"
+  },
+  {
+   "name": "t=1300 state.tl.color",
+   "ok": true,
+   "detail": "('rgb(246,239,226)', 'rgb(246,239,226)')"
+  },
+  {
+   "name": "t=1300 state.tr.p",
+   "ok": true,
+   "detail": "(0.117, 0.117)"
+  },
+  {
+   "name": "t=1300 state.tr.theta",
+   "ok": true,
+   "detail": "(2.776, 2.776)"
+  },
+  {
+   "name": "t=1300 state.tr.cos",
+   "ok": true,
+   "detail": "(-0.934, -0.934)"
+  },
+  {
+   "name": "t=1300 state.tr.shade",
+   "ok": true,
+   "detail": "(0.979, 0.979)"
+  },
+  {
+   "name": "t=1300 state.tr.corner",
+   "ok": true,
+   "detail": "([485.3, 264.7], [485.3, 264.7])"
+  },
+  {
+   "name": "t=1300 DOM flap-tr.points",
+   "ok": true,
+   "detail": "('485.3,264.7 480,110 640,270', '485.30,264.70 480.00,110.00 640.00,270.00')"
+  },
+  {
+   "name": "t=1300 DOM crease-tr.opacity",
+   "ok": true,
+   "detail": "('0.237', 0.237)"
+  },
+  {
+   "name": "t=1300 state.tr.color",
+   "ok": true,
+   "detail": "('rgb(241,234,221)', 'rgb(241,234,221)')"
+  },
+  {
+   "name": "t=1300 state.br.p",
+   "ok": true,
+   "detail": "(0, 0.0)"
+  },
+  {
+   "name": "t=1300 state.br.theta",
+   "ok": true,
+   "detail": "(3.142, 3.142)"
+  },
+  {
+   "name": "t=1300 state.br.cos",
+   "ok": true,
+   "detail": "(-1, -1.0)"
+  },
+  {
+   "name": "t=1300 state.br.shade",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=1300 state.br.corner",
+   "ok": true,
+   "detail": "([480, 270], [480.0, 270.0])"
+  },
+  {
+   "name": "t=1300 DOM flap-br.points",
+   "ok": true,
+   "detail": "('480,270 640,270 480,430', '480.00,270.00 640.00,270.00 480.00,430.00')"
+  },
+  {
+   "name": "t=1300 DOM crease-br.opacity",
+   "ok": true,
+   "detail": "('0.150', 0.15)"
+  },
+  {
+   "name": "t=1300 state.br.color",
+   "ok": true,
+   "detail": "('rgb(246,239,226)', 'rgb(246,239,226)')"
+  },
+  {
+   "name": "t=1300 state.bl.p",
+   "ok": true,
+   "detail": "(0, 0.0)"
+  },
+  {
+   "name": "t=1300 state.bl.theta",
+   "ok": true,
+   "detail": "(3.142, 3.142)"
+  },
+  {
+   "name": "t=1300 state.bl.cos",
+   "ok": true,
+   "detail": "(-1, -1.0)"
+  },
+  {
+   "name": "t=1300 state.bl.shade",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=1300 state.bl.corner",
+   "ok": true,
+   "detail": "([480, 270], [480.0, 270.0])"
+  },
+  {
+   "name": "t=1300 DOM flap-bl.points",
+   "ok": true,
+   "detail": "('480,270 320,270 480,430', '480.00,270.00 320.00,270.00 480.00,430.00')"
+  },
+  {
+   "name": "t=1300 DOM crease-bl.opacity",
+   "ok": true,
+   "detail": "('0.150', 0.15)"
+  },
+  {
+   "name": "t=1300 state.bl.color",
+   "ok": true,
+   "detail": "('rgb(246,239,226)', 'rgb(246,239,226)')"
+  },
+  {
+   "name": "t=1300 reference frame size 960x540",
+   "ok": true,
+   "detail": "((960, 540), (960, 540))"
+  },
+  {
+   "name": "t=1300 pixel similarity >= 0.985",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "t=1950 no JS errors",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "t=1950 no external resource hosts",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "t=1950 timecode",
+   "ok": true,
+   "detail": "1.950s"
+  },
+  {
+   "name": "t=1950 clean hides controls",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "t=1950 JS hash matches independent Python hash",
+   "ok": true,
+   "detail": "('07f47827', '07f47827')"
+  },
+  {
+   "name": "t=1950 state.tl.p",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=1950 state.tl.theta",
+   "ok": true,
+   "detail": "(0, 0.0)"
+  },
+  {
+   "name": "t=1950 state.tl.cos",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=1950 state.tl.shade",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=1950 state.tl.corner",
+   "ok": true,
+   "detail": "([320, 110], [320.0, 110.0])"
+  },
+  {
+   "name": "t=1950 DOM flap-tl.points",
+   "ok": true,
+   "detail": "('320,110 480,110 320,270', '320.00,110.00 480.00,110.00 320.00,270.00')"
+  },
+  {
+   "name": "t=1950 DOM crease-tl.opacity",
+   "ok": true,
+   "detail": "('0.900', 0.9)"
+  },
+  {
+   "name": "t=1950 state.tl.color",
+   "ok": true,
+   "detail": "('rgb(246,239,226)', 'rgb(246,239,226)')"
+  },
+  {
+   "name": "t=1950 state.tr.p",
+   "ok": true,
+   "detail": "(0.972, 0.972)"
+  },
+  {
+   "name": "t=1950 state.tr.theta",
+   "ok": true,
+   "detail": "(0.089, 0.089)"
+  },
+  {
+   "name": "t=1950 state.tr.cos",
+   "ok": true,
+   "detail": "(0.996, 0.996)"
+  },
+  {
+   "name": "t=1950 state.tr.shade",
+   "ok": true,
+   "detail": "(0.999, 0.999)"
+  },
+  {
+   "name": "t=1950 state.tr.corner",
+   "ok": true,
+   "detail": "([639.68, 110.32], [639.68, 110.32])"
+  },
+  {
+   "name": "t=1950 DOM flap-tr.points",
+   "ok": true,
+   "detail": "('639.68,110.32 480,110 640,270', '639.68,110.32 480.00,110.00 640.00,270.00')"
+  },
+  {
+   "name": "t=1950 DOM crease-tr.opacity",
+   "ok": true,
+   "detail": "('0.879', 0.879)"
+  },
+  {
+   "name": "t=1950 state.tr.color",
+   "ok": true,
+   "detail": "('rgb(246,239,226)', 'rgb(246,239,226)')"
+  },
+  {
+   "name": "t=1950 state.br.p",
+   "ok": true,
+   "detail": "(0.006, 0.006)"
+  },
+  {
+   "name": "t=1950 state.br.theta",
+   "ok": true,
+   "detail": "(3.122, 3.122)"
+  },
+  {
+   "name": "t=1950 state.br.cos",
+   "ok": true,
+   "detail": "(-1, -1.0)"
+  },
+  {
+   "name": "t=1950 state.br.shade",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=1950 state.br.corner",
+   "ok": true,
+   "detail": "([480.01, 270.01], [480.01, 270.01])"
+  },
+  {
+   "name": "t=1950 DOM flap-br.points",
+   "ok": true,
+   "detail": "('480.01,270.01 640,270 480,430', '480.01,270.01 640.00,270.00 480.00,430.00')"
+  },
+  {
+   "name": "t=1950 DOM crease-br.opacity",
+   "ok": true,
+   "detail": "('0.155', 0.155)"
+  },
+  {
+   "name": "t=1950 state.br.color",
+   "ok": true,
+   "detail": "('rgb(246,239,226)', 'rgb(246,239,226)')"
+  },
+  {
+   "name": "t=1950 state.bl.p",
+   "ok": true,
+   "detail": "(0, 0.0)"
+  },
+  {
+   "name": "t=1950 state.bl.theta",
+   "ok": true,
+   "detail": "(3.142, 3.142)"
+  },
+  {
+   "name": "t=1950 state.bl.cos",
+   "ok": true,
+   "detail": "(-1, -1.0)"
+  },
+  {
+   "name": "t=1950 state.bl.shade",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=1950 state.bl.corner",
+   "ok": true,
+   "detail": "([480, 270], [480.0, 270.0])"
+  },
+  {
+   "name": "t=1950 DOM flap-bl.points",
+   "ok": true,
+   "detail": "('480,270 320,270 480,430', '480.00,270.00 320.00,270.00 480.00,430.00')"
+  },
+  {
+   "name": "t=1950 DOM crease-bl.opacity",
+   "ok": true,
+   "detail": "('0.150', 0.15)"
+  },
+  {
+   "name": "t=1950 state.bl.color",
+   "ok": true,
+   "detail": "('rgb(246,239,226)', 'rgb(246,239,226)')"
+  },
+  {
+   "name": "t=1950 reference frame size 960x540",
+   "ok": true,
+   "detail": "((960, 540), (960, 540))"
+  },
+  {
+   "name": "t=1950 pixel similarity >= 0.985",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "t=2600 no JS errors",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "t=2600 no external resource hosts",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "t=2600 timecode",
+   "ok": true,
+   "detail": "2.600s"
+  },
+  {
+   "name": "t=2600 clean hides controls",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "t=2600 JS hash matches independent Python hash",
+   "ok": true,
+   "detail": "('07f47827', '07f47827')"
+  },
+  {
+   "name": "t=2600 state.tl.p",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=2600 state.tl.theta",
+   "ok": true,
+   "detail": "(0, 0.0)"
+  },
+  {
+   "name": "t=2600 state.tl.cos",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=2600 state.tl.shade",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=2600 state.tl.corner",
+   "ok": true,
+   "detail": "([320, 110], [320.0, 110.0])"
+  },
+  {
+   "name": "t=2600 DOM flap-tl.points",
+   "ok": true,
+   "detail": "('320,110 480,110 320,270', '320.00,110.00 480.00,110.00 320.00,270.00')"
+  },
+  {
+   "name": "t=2600 DOM crease-tl.opacity",
+   "ok": true,
+   "detail": "('0.900', 0.9)"
+  },
+  {
+   "name": "t=2600 state.tl.color",
+   "ok": true,
+   "detail": "('rgb(246,239,226)', 'rgb(246,239,226)')"
+  },
+  {
+   "name": "t=2600 state.tr.p",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=2600 state.tr.theta",
+   "ok": true,
+   "detail": "(0, 0.0)"
+  },
+  {
+   "name": "t=2600 state.tr.cos",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=2600 state.tr.shade",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=2600 state.tr.corner",
+   "ok": true,
+   "detail": "([640, 110], [640.0, 110.0])"
+  },
+  {
+   "name": "t=2600 DOM flap-tr.points",
+   "ok": true,
+   "detail": "('640,110 480,110 640,270', '640.00,110.00 480.00,110.00 640.00,270.00')"
+  },
+  {
+   "name": "t=2600 DOM crease-tr.opacity",
+   "ok": true,
+   "detail": "('0.900', 0.9)"
+  },
+  {
+   "name": "t=2600 state.tr.color",
+   "ok": true,
+   "detail": "('rgb(246,239,226)', 'rgb(246,239,226)')"
+  },
+  {
+   "name": "t=2600 state.br.p",
+   "ok": true,
+   "detail": "(0.772, 0.772)"
+  },
+  {
+   "name": "t=2600 state.br.theta",
+   "ok": true,
+   "detail": "(0.715, 0.715)"
+  },
+  {
+   "name": "t=2600 state.br.cos",
+   "ok": true,
+   "detail": "(0.755, 0.755)"
+  },
+  {
+   "name": "t=2600 state.br.shade",
+   "ok": true,
+   "detail": "(0.922, 0.922)"
+  },
+  {
+   "name": "t=2600 state.br.corner",
+   "ok": true,
+   "detail": "([620.41, 410.41], [620.41, 410.41])"
+  },
+  {
+   "name": "t=2600 DOM flap-br.points",
+   "ok": true,
+   "detail": "('620.41,410.41 640,270 480,430', '620.41,410.41 640.00,270.00 480.00,430.00')"
+  },
+  {
+   "name": "t=2600 DOM crease-br.opacity",
+   "ok": true,
+   "detail": "('0.729', 0.729)"
+  },
+  {
+   "name": "t=2600 state.br.color",
+   "ok": true,
+   "detail": "('rgb(227,220,208)', 'rgb(227,220,208)')"
+  },
+  {
+   "name": "t=2600 state.bl.p",
+   "ok": true,
+   "detail": "(0, 0.0)"
+  },
+  {
+   "name": "t=2600 state.bl.theta",
+   "ok": true,
+   "detail": "(3.142, 3.142)"
+  },
+  {
+   "name": "t=2600 state.bl.cos",
+   "ok": true,
+   "detail": "(-1, -1.0)"
+  },
+  {
+   "name": "t=2600 state.bl.shade",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=2600 state.bl.corner",
+   "ok": true,
+   "detail": "([480, 270], [480.0, 270.0])"
+  },
+  {
+   "name": "t=2600 DOM flap-bl.points",
+   "ok": true,
+   "detail": "('480,270 320,270 480,430', '480.00,270.00 320.00,270.00 480.00,430.00')"
+  },
+  {
+   "name": "t=2600 DOM crease-bl.opacity",
+   "ok": true,
+   "detail": "('0.150', 0.15)"
+  },
+  {
+   "name": "t=2600 state.bl.color",
+   "ok": true,
+   "detail": "('rgb(246,239,226)', 'rgb(246,239,226)')"
+  },
+  {
+   "name": "t=2600 reference frame size 960x540",
+   "ok": true,
+   "detail": "((960, 540), (960, 540))"
+  },
+  {
+   "name": "t=2600 pixel similarity >= 0.985",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "t=3250 no JS errors",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "t=3250 no external resource hosts",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "t=3250 timecode",
+   "ok": true,
+   "detail": "3.250s"
+  },
+  {
+   "name": "t=3250 clean hides controls",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "t=3250 JS hash matches independent Python hash",
+   "ok": true,
+   "detail": "('07f47827', '07f47827')"
+  },
+  {
+   "name": "t=3250 state.tl.p",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=3250 state.tl.theta",
+   "ok": true,
+   "detail": "(0, 0.0)"
+  },
+  {
+   "name": "t=3250 state.tl.cos",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=3250 state.tl.shade",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=3250 state.tl.corner",
+   "ok": true,
+   "detail": "([320, 110], [320.0, 110.0])"
+  },
+  {
+   "name": "t=3250 DOM flap-tl.points",
+   "ok": true,
+   "detail": "('320,110 480,110 320,270', '320.00,110.00 480.00,110.00 320.00,270.00')"
+  },
+  {
+   "name": "t=3250 DOM crease-tl.opacity",
+   "ok": true,
+   "detail": "('0.900', 0.9)"
+  },
+  {
+   "name": "t=3250 state.tl.color",
+   "ok": true,
+   "detail": "('rgb(246,239,226)', 'rgb(246,239,226)')"
+  },
+  {
+   "name": "t=3250 state.tr.p",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=3250 state.tr.theta",
+   "ok": true,
+   "detail": "(0, 0.0)"
+  },
+  {
+   "name": "t=3250 state.tr.cos",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=3250 state.tr.shade",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=3250 state.tr.corner",
+   "ok": true,
+   "detail": "([640, 110], [640.0, 110.0])"
+  },
+  {
+   "name": "t=3250 DOM flap-tr.points",
+   "ok": true,
+   "detail": "('640,110 480,110 640,270', '640.00,110.00 480.00,110.00 640.00,270.00')"
+  },
+  {
+   "name": "t=3250 DOM crease-tr.opacity",
+   "ok": true,
+   "detail": "('0.900', 0.9)"
+  },
+  {
+   "name": "t=3250 state.tr.color",
+   "ok": true,
+   "detail": "('rgb(246,239,226)', 'rgb(246,239,226)')"
+  },
+  {
+   "name": "t=3250 state.br.p",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=3250 state.br.theta",
+   "ok": true,
+   "detail": "(0, 0.0)"
+  },
+  {
+   "name": "t=3250 state.br.cos",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=3250 state.br.shade",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=3250 state.br.corner",
+   "ok": true,
+   "detail": "([640, 430], [640.0, 430.0])"
+  },
+  {
+   "name": "t=3250 DOM flap-br.points",
+   "ok": true,
+   "detail": "('640,430 640,270 480,430', '640.00,430.00 640.00,270.00 480.00,430.00')"
+  },
+  {
+   "name": "t=3250 DOM crease-br.opacity",
+   "ok": true,
+   "detail": "('0.900', 0.9)"
+  },
+  {
+   "name": "t=3250 state.br.color",
+   "ok": true,
+   "detail": "('rgb(246,239,226)', 'rgb(246,239,226)')"
+  },
+  {
+   "name": "t=3250 state.bl.p",
+   "ok": true,
+   "detail": "(0.303, 0.303)"
+  },
+  {
+   "name": "t=3250 state.bl.theta",
+   "ok": true,
+   "detail": "(2.19, 2.19)"
+  },
+  {
+   "name": "t=3250 state.bl.cos",
+   "ok": true,
+   "detail": "(-0.58, -0.58)"
+  },
+  {
+   "name": "t=3250 state.bl.shade",
+   "ok": true,
+   "detail": "(0.866, 0.866)"
+  },
+  {
+   "name": "t=3250 state.bl.corner",
+   "ok": true,
+   "detail": "([446.43, 303.57], [446.43, 303.57])"
+  },
+  {
+   "name": "t=3250 DOM flap-bl.points",
+   "ok": true,
+   "detail": "('446.43,303.57 320,270 480,430', '446.43,303.57 320.00,270.00 480.00,430.00')"
+  },
+  {
+   "name": "t=3250 DOM crease-bl.opacity",
+   "ok": true,
+   "detail": "('0.377', 0.377)"
+  },
+  {
+   "name": "t=3250 state.bl.color",
+   "ok": true,
+   "detail": "('rgb(213,207,196)', 'rgb(213,207,196)')"
+  },
+  {
+   "name": "t=3250 reference frame size 960x540",
+   "ok": true,
+   "detail": "((960, 540), (960, 540))"
+  },
+  {
+   "name": "t=3250 pixel similarity >= 0.985",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "t=4000 no JS errors",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "t=4000 no external resource hosts",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "t=4000 timecode",
+   "ok": true,
+   "detail": "4.000s"
+  },
+  {
+   "name": "t=4000 clean hides controls",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "t=4000 JS hash matches independent Python hash",
+   "ok": true,
+   "detail": "('07f47827', '07f47827')"
+  },
+  {
+   "name": "t=4000 state.tl.p",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=4000 state.tl.theta",
+   "ok": true,
+   "detail": "(0, 0.0)"
+  },
+  {
+   "name": "t=4000 state.tl.cos",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=4000 state.tl.shade",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=4000 state.tl.corner",
+   "ok": true,
+   "detail": "([320, 110], [320.0, 110.0])"
+  },
+  {
+   "name": "t=4000 DOM flap-tl.points",
+   "ok": true,
+   "detail": "('320,110 480,110 320,270', '320.00,110.00 480.00,110.00 320.00,270.00')"
+  },
+  {
+   "name": "t=4000 DOM crease-tl.opacity",
+   "ok": true,
+   "detail": "('0.900', 0.9)"
+  },
+  {
+   "name": "t=4000 state.tl.color",
+   "ok": true,
+   "detail": "('rgb(246,239,226)', 'rgb(246,239,226)')"
+  },
+  {
+   "name": "t=4000 state.tr.p",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=4000 state.tr.theta",
+   "ok": true,
+   "detail": "(0, 0.0)"
+  },
+  {
+   "name": "t=4000 state.tr.cos",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=4000 state.tr.shade",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=4000 state.tr.corner",
+   "ok": true,
+   "detail": "([640, 110], [640.0, 110.0])"
+  },
+  {
+   "name": "t=4000 DOM flap-tr.points",
+   "ok": true,
+   "detail": "('640,110 480,110 640,270', '640.00,110.00 480.00,110.00 640.00,270.00')"
+  },
+  {
+   "name": "t=4000 DOM crease-tr.opacity",
+   "ok": true,
+   "detail": "('0.900', 0.9)"
+  },
+  {
+   "name": "t=4000 state.tr.color",
+   "ok": true,
+   "detail": "('rgb(246,239,226)', 'rgb(246,239,226)')"
+  },
+  {
+   "name": "t=4000 state.br.p",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=4000 state.br.theta",
+   "ok": true,
+   "detail": "(0, 0.0)"
+  },
+  {
+   "name": "t=4000 state.br.cos",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=4000 state.br.shade",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=4000 state.br.corner",
+   "ok": true,
+   "detail": "([640, 430], [640.0, 430.0])"
+  },
+  {
+   "name": "t=4000 DOM flap-br.points",
+   "ok": true,
+   "detail": "('640,430 640,270 480,430', '640.00,430.00 640.00,270.00 480.00,430.00')"
+  },
+  {
+   "name": "t=4000 DOM crease-br.opacity",
+   "ok": true,
+   "detail": "('0.900', 0.9)"
+  },
+  {
+   "name": "t=4000 state.br.color",
+   "ok": true,
+   "detail": "('rgb(246,239,226)', 'rgb(246,239,226)')"
+  },
+  {
+   "name": "t=4000 state.bl.p",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=4000 state.bl.theta",
+   "ok": true,
+   "detail": "(0, 0.0)"
+  },
+  {
+   "name": "t=4000 state.bl.cos",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=4000 state.bl.shade",
+   "ok": true,
+   "detail": "(1, 1.0)"
+  },
+  {
+   "name": "t=4000 state.bl.corner",
+   "ok": true,
+   "detail": "([320, 430], [320.0, 430.0])"
+  },
+  {
+   "name": "t=4000 DOM flap-bl.points",
+   "ok": true,
+   "detail": "('320,430 320,270 480,430', '320.00,430.00 320.00,270.00 480.00,430.00')"
+  },
+  {
+   "name": "t=4000 DOM crease-bl.opacity",
+   "ok": true,
+   "detail": "('0.900', 0.9)"
+  },
+  {
+   "name": "t=4000 state.bl.color",
+   "ok": true,
+   "detail": "('rgb(246,239,226)', 'rgb(246,239,226)')"
+  },
+  {
+   "name": "t=4000 reference frame size 960x540",
+   "ok": true,
+   "detail": "((960, 540), (960, 540))"
+  },
+  {
+   "name": "t=4000 pixel similarity >= 0.985",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "determinism: t=1950 renders byte-identical twice",
+   "ok": true,
+   "detail": "('853ce3e99fd8', '853ce3e99fd8')"
+  },
+  {
+   "name": "interaction: initial t is 0 and paused",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "interaction: play advances t in real time; pause freezes it",
+   "ok": true,
+   "detail": "{'t_after_0.7s_play': 700, 't_pause1': 700, 't_pause2': 700, 'ok': True}"
+  },
+  {
+   "name": "interaction: 0.25x speed advances ~4x slower",
+   "ok": true,
+   "detail": "{'speed': 0.25, 't_after_0.8s': 199.97499999999997, 't_fast_ref': 700, 'ok': True}"
+  },
+  {
+   "name": "interaction: back to 1x",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "interaction: scrubber jumps to 1830 ms and updates SVG geometry",
+   "ok": true,
+   "detail": "{'timecode': '1.830s', 't': 1830, 'tl': '320,110 480,110 320,270', 'ok': True}"
+  },
+  {
+   "name": "interaction: replay restarts from 0",
+   "ok": true,
+   "detail": "133.29999999999973"
+  },
+  {
+   "name": "interaction: Space toggles play/pause",
+   "ok": true,
+   "detail": "(True, False)"
+  },
+  {
+   "name": "interaction: ArrowRight steps +100 ms",
+   "ok": true,
+   "detail": "(66.66800000000012, 166.66800000000012)"
+  },
+  {
+   "name": "interaction: animation runs at >= 30 fps (headless, software render)",
+   "ok": true,
+   "detail": "58.9"
+  },
+  {
+   "name": "viewport 390x844: no horizontal overflow",
+   "ok": true,
+   "detail": "(390, 390)"
+  },
+  {
+   "name": "viewport 390x844: screenshot rendered (not blank)",
+   "ok": true,
+   "detail": "((390, 844), 49.62)"
+  },
+  {
+   "name": "viewport 768x900: no horizontal overflow",
+   "ok": true,
+   "detail": "(768, 768)"
+  },
+  {
+   "name": "viewport 768x900: screenshot rendered (not blank)",
+   "ok": true,
+   "detail": "((768, 900), 63.29)"
+  },
+  {
+   "name": "viewport 1440x900: no horizontal overflow",
+   "ok": true,
+   "detail": "(1440, 1440)"
+  },
+  {
+   "name": "viewport 1440x900: screenshot rendered (not blank)",
+   "ok": true,
+   "detail": "((1440, 900), 58.31)"
+  }
+ ],
+ "determinism": {
+  "t1950_sha256_run1": "853ce3e99fd82ad36753fdd610beeeddd86fd14c39e6bafbbbdb4d090755e168",
+  "t1950_sha256_run2": "853ce3e99fd82ad36753fdd610beeeddd86fd14c39e6bafbbbdb4d090755e168",
+  "identical": true,
+  "agg_hash": "07f47827"
+ },
+ "summary": {
+  "total": 304,
+  "passed": 304,
+  "failed": 0,
+  "all_passed": true
+ },
+ "environment": {
+  "python": "3.13.14",
+  "browser": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+  "key_times_ms": [
+   0,
+   650,
+   1300,
+   1950,
+   2600,
+   3250,
+   4000
+  ],
+  "viewport_reference": "960x540 deviceScaleFactor=1"
+ }
+}

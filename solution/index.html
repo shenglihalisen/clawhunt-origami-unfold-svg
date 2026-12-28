@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>折纸展开 — SVG 与动画</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="stage-wrap" id="stage-wrap">
+    <svg class="scene" id="scene" viewBox="0 0 960 540" width="960" height="540"
+         xmlns="http://www.w3.org/2000/svg" role="img" aria-label="四角折纸按阶段展开的 SVG 动画舞台 960×540">
+      <defs>
+        <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#101a2b"/>
+          <stop offset="1" stop-color="#1b2b45"/>
+        </linearGradient>
+        <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#5b8db8" stop-opacity="0.28"/>
+          <stop offset="1" stop-color="#5b8db8" stop-opacity="0"/>
+        </radialGradient>
+        <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+          <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#050b14" flood-opacity="0.55"/>
+        </filter>
+      </defs>
+      <rect x="0" y="0" width="960" height="540" fill="url(#bg)"/>
+      <ellipse cx="480" cy="270" rx="380" ry="250" fill="url(#halo)"/>
+      <text x="480" y="58" class="kicker" text-anchor="middle">ORIGAMI · SVG UNFOLD</text>
+      <text x="480" y="92" class="subtitle" text-anchor="middle" id="stage-text">阶段 1 · 左上折页展开</text>
+
+      <!-- 折纸四翼：按 tl,tr,br,bl 固定绘制次序，正交投影绕折痕旋转 -->
+      <g id="paper" filter="url(#shadow)" stroke="#c9b99c" stroke-width="1.4" stroke-linejoin="round">
+        <polygon id="base" points="480,110 640,270 480,430 320,270" fill="#f6efe2"/>
+        <polygon class="flap" id="flap-tl" points=""/>
+        <polygon class="flap" id="flap-tr" points=""/>
+        <polygon class="flap" id="flap-br" points=""/>
+        <polygon class="flap" id="flap-bl" points=""/>
+      </g>
+      <!-- 折痕线：随对应折页展开进度显示 -->
+      <g id="creases" stroke="#8a7660" stroke-width="1.6" stroke-dasharray="6 5">
+        <line id="crease-tl" x1="480" y1="110" x2="320" y2="270" opacity="0.15"/>
+        <line id="crease-tr" x1="480" y1="110" x2="640" y2="270" opacity="0.15"/>
+        <line id="crease-br" x1="640" y1="270" x2="480" y2="430" opacity="0.15"/>
+        <line id="crease-bl" x1="320" y1="270" x2="480" y2="430" opacity="0.15"/>
+      </g>
+      <circle cx="480" cy="270" r="3" fill="#c9b99c" opacity="0.65"/>
+      <text x="480" y="492" class="caption" text-anchor="middle">四角折页 · 正交投影 · 单时钟 t ∈ [0, 4000] ms</text>
+    </svg>
+  </div>
+
+  <!-- 控制条（?clean=1 时隐藏，参考帧不含控制条） -->
+  <div class="hud" id="hud" role="group" aria-label="动效控制">
+    <button type="button" class="hbtn" id="btn-play" aria-pressed="false">▶ 播放</button>
+    <button type="button" class="hbtn ghost" id="btn-replay">↺ 重播</button>
+    <span class="speeds" role="group" aria-label="播放速度">
+      <button type="button" class="hbtn speed" data-speed="0.25">0.25×</button>
+      <button type="button" class="hbtn speed" data-speed="0.5">0.5×</button>
+      <button type="button" class="hbtn speed" data-speed="1" aria-pressed="true">1×</button>
+    </span>
+    <input type="range" id="scrub" min="0" max="4000" step="10" value="0" aria-label="时间轴（毫秒）">
+    <output class="timecode" id="timecode" for="scrub">0.000s</output>
+    <span class="stage-label" id="stage">阶段 1 · 左上折页展开</span>
+    <span class="hash" id="hash-readout">hash</span>
+  </div>
+
+  <script src="motion.js"></script>
+</body>
+</html>
